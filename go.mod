@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/gabriel-vasile/mimetype v1.4.16
 	go.laravel.com v0.2.0
-	golang.org/x/net v0.62.0
+	golang.org/x/net v0.63.0
 )
 
 require (
