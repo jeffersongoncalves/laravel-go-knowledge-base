@@ -2,6 +2,10 @@
 
 # Laravel Go Knowledge Base
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-knowledge-base?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-knowledge-base/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-knowledge-base/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-knowledge-base/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-knowledge-base?style=flat-square)](LICENSE.md)
+
 A multilingual knowledge base for [Laravel for Go](https://go.laravel.com): a category tree, articles with version history, feedback and related articles, curated collections, one version per configured language with the default language authoritative, a single visibility rule (public, customers, internal) that also covers the category tree, a help-center read API that resolves every page for a language and audience, and article images and files served through a route that checks the article's visibility on every request.
 
 Go port of [jeffersongoncalves/laravel-knowledge-base](https://github.com/jeffersongoncalves/laravel-knowledge-base).
