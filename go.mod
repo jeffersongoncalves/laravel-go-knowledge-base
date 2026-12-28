@@ -3,7 +3,7 @@ module github.com/jeffersongoncalves/laravel-go-knowledge-base
 go 1.27.4
 
 require (
-	github.com/gabriel-vasile/mimetype v1.4.16
+	github.com/gabriel-vasile/mimetype v1.4.17
 	go.laravel.com v0.7.0
 	golang.org/x/net v0.65.0
 )
